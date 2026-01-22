@@ -12,9 +12,9 @@ const APKClassifier = () => {
   const [totalAnalyzed, setTotalAnalyzed] = useState(null);
   const [feedbackGiven, setFeedbackGiven] = useState(false);
 
-  const COUNTER_API = 'process.env.REACT_APP_COUNTER_API';
-  const BACKEND_API = 'process.env.REACT_APP_BACKEND_API';
-  const CONTACT_EMAIL = 'process.env.REACT_APP_EMAIL';
+  const COUNTER_API = process.env.REACT_APP_COUNTER_API;
+  const BACKEND_API = process.env.REACT_APP_BACKEND_API;
+  const CONTACT_EMAIL = process.env.REACT_APP_EMAIL;
 
   const extractCounterValue = (data) => {
     if (data?.data?.up_count !== undefined) {
