@@ -162,12 +162,12 @@ const APKClassifier = () => {
       {/* Navigation */}
       <nav className="bg-black/20 backdrop-blur-lg border-b border-purple-500/10">
         <div className="container mx-auto px-4">
-          <div className="flex gap-1">
+          <div className="flex gap-4 overflow-x-auto whitespace-nowrap scrollbar-hide">
             {['features', 'analyzer', 'about', 'support'].map(tab => (
               <button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
-                className={`px-6 py-3 font-medium capitalize transition-all ${
+                className={`px-6 py-3 font-medium capitalize transition-all flex-shrink-0 ${
                   activeTab === tab
                     ? 'text-white border-b-2 border-purple-400'
                     : 'text-purple-200 hover:text-white'
@@ -467,7 +467,7 @@ const APKClassifier = () => {
       {/* Footer */}
       <footer className="bg-black/30 backdrop-blur-lg border-t border-purple-500/20 mt-12">
         <div className="container mx-auto px-4 py-6 text-center text-purple-300 space-y-4">
-          <p>APK Framework Classifier</p>
+          <p>Haardik Bhagtani</p>
 
           {totalAnalyzed !== null && (
             <div className="text-purple-300 text-sm">
